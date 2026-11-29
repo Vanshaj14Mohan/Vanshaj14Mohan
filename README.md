@@ -19,7 +19,7 @@
   
 ---
 
-## 🌐 Connect With Me On
+## 🌐 Connect With Me On: 
 <p align="center">
   <a href="https://linkedin.com/in/vanshajpmohan"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
   <a href="https://x.com/VanshajKum1406"><img src="https://skillicons.dev/icons?i=twitter" height="40"/></a>
