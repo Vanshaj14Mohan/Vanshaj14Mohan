@@ -28,7 +28,7 @@
 
 ---
 
-## 🛠️ Languages & Popular Tools
+## 🛠️ Languages & Popular Tools:
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,js,c,cpp,html,css,react,nodejs,express,mongodb,mysql,git,bootstrap,tailwind,tensorflow,pytorch,opencv" />
 </p>
