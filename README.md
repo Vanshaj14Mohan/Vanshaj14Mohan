@@ -44,7 +44,7 @@
 
 ---
 
-## 📈 Most Used Languages
+## 📈 Most Used Languages:
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanshaj14mohan&layout=compact&theme=tokyonight&langs_count=8" />
 </p>
