@@ -35,7 +35,7 @@
 
 ---
 
-## 📊 GitHub Stats:
+## 📊 GitHub Stats So Far:
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=vanshaj14mohan&show_icons=true&theme=tokyonight" />
   <br/>
