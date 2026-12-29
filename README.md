@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Vanshaj P Mohan</h1>
-<h3 align="center">Data Science | Data Analytics | Web Development Enthusiast</h3>
+<h3 align="center">Data Science | Data Analytics Enthusiast</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=vanshaj14mohan&label=Profile%20views&color=0e75b6&style=flat" />
